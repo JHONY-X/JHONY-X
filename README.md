@@ -5,23 +5,30 @@
   <br/><br/>
 </div>
 
-<div align="center">
-  <a href="https://github.com/JHONY-X">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&pause=1400&color=6F9CFF&center=true&vCenter=true&width=520&lines=ERMIAS+DEREJE" alt="Ermias Dereje" />
-  </a>
-  <br/>
-  <sub>TypeScript / JavaScript / Dart</sub>
-  <br/><br/>
-  <a href="https://github.com/JHONY-X">
-    <img src="https://img.shields.io/badge/GITHUB-JHONY--X-0d1117?style=flat-square&logo=github&logoColor=6f9cff" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/ermias-dereje-258266356">
-    <img src="https://img.shields.io/badge/LINKEDIN-ERMIAS-0d1117?style=flat-square&logo=linkedin&logoColor=6f9cff" alt="LinkedIn" />
-  </a>
-  <a href="https://t.me/Yoni_yoi">
-    <img src="https://img.shields.io/badge/TELEGRAM-CONNECT-0d1117?style=flat-square&logo=telegram&logoColor=6f9cff" alt="Telegram" />
-  </a>
-</div>
+<table>
+  <tr>
+    <td width="66%" valign="middle">
+      <sub><code>ERGENT / FULL-STACK ENGINEER</code></sub>
+      <br/><br/>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&pause=1400&color=6F9CFF&vCenter=true&width=520&lines=ERMIAS+DEREJE" alt="Ermias Dereje" />
+      <br/>
+      <sub>TypeScript / JavaScript / Dart</sub>
+      <br/><br/>
+      <a href="https://github.com/JHONY-X">
+        <img src="https://img.shields.io/badge/GITHUB-JHONY--X-0d1117?style=flat-square&logo=github&logoColor=6f9cff" alt="GitHub" />
+      </a>
+      <a href="https://www.linkedin.com/in/ermias-dereje-258266356">
+        <img src="https://img.shields.io/badge/LINKEDIN-ERMIAS-0d1117?style=flat-square&logo=linkedin&logoColor=6f9cff" alt="LinkedIn" />
+      </a>
+      <a href="https://t.me/Yoni_yoi">
+        <img src="https://img.shields.io/badge/TELEGRAM-CONNECT-0d1117?style=flat-square&logo=telegram&logoColor=6f9cff" alt="Telegram" />
+      </a>
+    </td>
+    <td width="34%" align="right" valign="middle">
+      <img src="https://avatars.githubusercontent.com/u/199491298?v=4" width="260" alt="Ermias Dereje" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
