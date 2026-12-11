@@ -1,65 +1,109 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm ERMIAS DEREJE</h1>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0b1020&height=8" width="100%" />
+<sub><code>JHONY-X / LIVING IDENTITY</code></sub>
+ERMIAS
+DEREJE
+Full-Stack Developer · Ethical Hacker · Software Engineering Student
+
+Ethiopia 🇪🇹
+
+GitHub · LinkedIn · Telegram
+
+<img src="https://github-readme-stats.vercel.app/api?username=JHONY-X&show_icons=true&hide_border=true&bg_color=0d1117&title_color=6f9cff&text_color=c9d1d9&icon_color=6f9cff&include_all_commits=true" height="150" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JHONY-X&layout=compact&hide_border=true&bg_color=0d1117&title_color=6f9cff&text_color=c9d1d9" height="150" alt="Most used languages" /></div>Identity, with signal
+<table>
+<tr>
+<td width="58%" valign="top">FULL-STACK DEVELOPER AND ETHICAL HACKER
+Focus: TypeScript · JavaScript · Dart · Python
+
+I build practical digital products, explore application security, and turn ideas into useful software.
+
+My work sits at the intersection of web engineering, mobile development, and cybersecurity.
+</td>
+<td width="42%" valign="top"><code>LIVE SIGNAL</code>
+- Location: Ethiopia
+- Education: Software Engineering
+- Primary direction: Full-stack engineering
+- Security direction: Web penetration testing
+- GitHub: @JHONY-X
+</td>
+</tr>
+</table>What moves the work
+<sub>CURRENT FOCUS</sub>
+Ideas taking shape
+
+<table>
+<tr>
+<td width="33%" valign="top">01 / Engineer
+Build responsive web applications, reliable APIs, and useful products.
+</td>
+<td width="33%" valign="top">02 / Secure
+Study web application security, ethical hacking, and practical penetration testing.
+</td>
+<td width="33%" valign="top">03 / Build
+Explore automation, mobile applications, and software that solves real problems.
+</td>
+</tr>
+</table>The tools behind the signal
+<sub>TOOLS · LANGUAGES · ENVIRONMENTS</sub>
+
+Area	Technologies
+Languages	TypeScript · JavaScript · Python · Dart
+Frontend	HTML · CSS · JavaScript · React
+Backend	Python · Django · Node.js · REST APIs
+Mobile	Flutter
+Databases	MySQL · Firebase
+Security	Kali Linux · Burp Suite · Nmap · Wireshark
+Tools	Git · GitHub · VS Code · Postman · Linux
 
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+Built, shipped, shared
+<sub>A SMALL UNIVERSE OF WORK</sub>
 
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+<table>
+<tr>
+<td width="50%" valign="top">Rohobot
+Web and mobile product development.
 
+Focus: Full-stack engineering · API integration
+</td>
+<td width="50%" valign="top">Smart Expense Tracker
+A personal finance application built with Flutter.
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=jhony-x&theme=github-dark&mode=dark" alt="jhony-x's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=jhony-x&theme=nightowl&hide_border=true&cache_seconds=86400" alt="jhony-x's GitHub Streak" width="49%" />
-</p>
+Focus: Mobile development · Fintech UI
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">Cybersecurity Labs
+Hands-on security learning and practical exercises.
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=jhony-x&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=jhony-x&theme=github-dark&mode=dark" alt="ERMIAS DEREJE's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=jhony-x&theme=github-dark&mode=dark" alt="jhony-x's Activity Graph" />
-</p>
+Focus: Web security · Linux · Penetration testing
+</td>
+<td width="50%" valign="top">Developer Experiments
+Small applications, algorithms, and engineering projects.
 
-
-
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+Focus: Python · JavaScript · Dart
+</td>
+</tr>
+</table>
+Explore the code: github.com/JHONY-X
+Momentum, made visible
+<div align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=JHONY-X&hide_border=true&background=0d1117&ring=6f9cff&fire=6f9cff&currStreakLabel=6f9cff&sideLabels=c9d1d9&dates=8b949e" width="90%" alt="GitHub contribution streak" />
 
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JHONY-X&bg_color=0d1117&color=c9d1d9&line=3978e8&point=6f9cff&area=true&hide_border=true" width="100%" alt="GitHub activity graph" /></div>The trail behind the work
+<div align="center"><img src="https://raw.githubusercontent.com/JHONY-X/JHONY-X/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" /></div>Credentials & milestones
+- GTST v2 — Certified Security Tester: cybersecurity training covering penetration testing, Linux administration, web security, malware analysis, digital forensics, OSINT, and network security.
+- ALX Hackathon: first hackathon experience.
+Current direction
+01  Strengthen full-stack engineering
+02  Build and ship complete projects
+03  Deepen Python and JavaScript skills
+04  Practice web security in legal labs
+05  Develop a strong engineering portfolio
+<div align="center">BUILD. SECURE. SHIP.
+Thoughtful collaboration. Ambitious products. Useful open source.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=jhony-x&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=jhony-x&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=jhony-x&theme=github-dark&mode=dark" />
-</picture>
+GitHub · LinkedIn
 
-
-
-<div align="center">
-  <!---->
+<sub>© ERMIAS DEREJE · JHONY-X</sub>
 </div>
-
-<p align="center"><sub>ERMIAS DEREJE · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
