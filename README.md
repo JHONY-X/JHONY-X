@@ -111,7 +111,7 @@
 | Frontend | HTML · CSS · JavaScript · React |
 | Backend | Python · Django · Node.js · REST APIs |
 | Mobile | Flutter |
-| Databases | MySQL · Firebase |
+| Databases | MySQL · Firebase . PostgreSQL|
 | Security | Kali Linux · Burp Suite · Nmap · Wireshark |
 | Tools | Git · GitHub · VS Code · Postman · Linux |
 
