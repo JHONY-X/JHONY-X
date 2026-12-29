@@ -120,7 +120,7 @@
 ## <code>┤ SIGNAL HISTORY ├</code>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JHONY-X&hide_border=true&background=white&ring=39FF14&fire=FF6B35&currStreakLabel=red&sideLabels=f8fafc&dates=94A3B8&border_radius=0" width="90%" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JHONY-X&hide_border=true&background=white&ring=39FF14&fire=FF6B35&currStreakLabel=red&sideLabels=red&dates=red&border_radius=0" width="90%" alt="GitHub contribution streak" />
   <br/><br/>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=JHONY-X&bg_color=111827&color=f8fafc&line=39FF14&point=FF6B35&area=true&hide_border=true&radius=0" width="100%" alt="GitHub activity graph" />
 </div>
